@@ -1,1 +1,2 @@
 walk 3b: message commit line
+walk 3b: editor commit line
